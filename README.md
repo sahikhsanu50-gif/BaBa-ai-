@@ -62,7 +62,7 @@ padding:20px;
 <body>
 
 <header>
-<h1>🌙 BABA AI</h1>
+<h1>BABA AI</h1>
 <p>आपका अपना AI और इस्लामिक लाइब्रेरी</p>
 </header>
 
